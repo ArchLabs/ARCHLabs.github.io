@@ -1,2 +1,11 @@
-theme: jekyll-theme-slate
-# show_downloads: "true"
+title: ArchLabs Linux
+description: Inspired by BunsenLabs. Powered by Arch Linux
+
+titles_from_headings:
+  enabled: false
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
