@@ -1,12 +1,24 @@
 
 ### RELEASE NOTES
 ---
+###### 2026.12.30 - Working on a new ArchLabs Release
+- Three and a half years later, the ArchLabs bug has bitten me and I am working on a new release. Nate has gone off grid, so it's like the early AL days, a solo project.
+
+- Heaps to do, refresh artwork, update the installer, make sure all options work, test, test and more testing. 
+
+- I don't intend to add anything new, just refresh everything. This is more of a nostalgia release than anything but, if the interest is there I will take it further.
+
+- The ArchLabs Discord Server is still running, feel fre to join us [there](https://discord.gg/eKqj3S9ep).
+
+- Keep your eyes peeled.
+
+---
 ###### 2023.06.07 - This Is The End
 - 2023.06.07 was the final release from ArchLabs.
 
 - Thank you all for your support and love over the years.
 
-- The community has wanted to stay together so join us at either our ArchLabs & Friends [Discord](https://discord.gg/9dk4Jdvc) or [Matrix](https://matrix.to/#/#archlabs&friends:matrix.org).
+- The community has wanted to stay together so join us at either our ArchLabs & Friends [Discord]((https://discord.gg/eKqj3S9ep) or [Matrix](https://matrix.to/#/#archlabs&friends:matrix.org).
 
 - Signing Off - The ArchLabs Team.
 
